@@ -423,6 +423,18 @@
         "android": "2.67.0.2"
       },
       "feedback_banner_visible": true,
+      "wallet_activation_disabled": true,
+      "disabled_credentials": [
+        "mDL",
+        "EuropeanHealthInsuranceCard",
+        "EuropeanDisabilityCard",
+        "education_attendance",
+        "education_degree",
+        "education_diploma",
+        "education_enrollment",
+        "residency",
+        "proof_of_age"
+      ],
       "ipatente_cta_visible": true,
       "discover_more_ced": {
         "min_app_version": {
@@ -590,12 +602,30 @@
         "routes": [
           "ITW_CARD_L3_ONBOARDING"
         ],
-        "level": "normal",
+        "level": "warning",
         "message": {
-          "it-IT":
-            "Al momento potresti non riuscire ad aggiungere alcuni documenti. Se succede, riprova più tardi.",
-          "en-EN":
-            "You may not be able to add some digital documents right now. If this happens, try again later."
+          "it-IT": "I sistemi di IT-Wallet sono in aggiornamento. Potrai aggiungere i tuoi documenti più tardi.",
+          "en-EN": "IT-Wallet systems are being updated. You will be able to add your documents later."
+        }
+      },
+      {
+        "routes": [
+          "ITW_DISCOVERY_INFO"
+        ],
+        "level": "warning",
+        "message": {
+          "it-IT": "I sistemi di IT-Wallet sono in aggiornamento. Potrai attivare il tuo portafoglio digitale più tardi.",
+          "en-EN": "IT-Wallet systems are currently being updated. You will be able to activate your digital wallet later."
+        }
+      },
+      {
+        "routes": [
+          "WALLET_HOME"
+        ],
+        "level": "warning",
+        "message": {
+          "it-IT": "I sistemi di IT-Wallet sono in aggiornamento. Se qualcosa non va, riprova più tardi.",
+          "en-EN": "IT-Wallet systems are being updated. If something goes wrong, please try again later."
         }
       }
     ]

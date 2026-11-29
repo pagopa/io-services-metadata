@@ -423,18 +423,6 @@
         "android": "2.67.0.2"
       },
       "feedback_banner_visible": true,
-      "wallet_activation_disabled": true,
-      "disabled_credentials": [
-        "mDL",
-        "EuropeanHealthInsuranceCard",
-        "EuropeanDisabilityCard",
-        "education_attendance",
-        "education_degree",
-        "education_diploma",
-        "education_enrollment",
-        "residency",
-        "proof_of_age"
-      ],
       "ipatente_cta_visible": true,
       "discover_more_ced": {
         "min_app_version": {
@@ -602,20 +590,12 @@
         "routes": [
           "ITW_CARD_L3_ONBOARDING"
         ],
-        "level": "critical",
+        "level": "normal",
         "message": {
-          "it-IT": "TODO copy catalogo credenziali L3",
-          "en-EN": "TODO copy L3 credentials catalogue"
-        }
-      },
-      {
-        "routes": [
-          "ITW_DISCOVERY_INFO"
-        ],
-        "level": "critical",
-        "message": {
-          "it-IT": "TODO copy discovery L3",
-          "en-EN": "TODO copy L3 discovery"
+          "it-IT":
+            "Al momento potresti non riuscire ad aggiungere alcuni documenti. Se succede, riprova più tardi.",
+          "en-EN":
+            "You may not be able to add some digital documents right now. If this happens, try again later."
         }
       }
     ]

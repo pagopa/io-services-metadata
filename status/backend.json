@@ -585,18 +585,6 @@
           "it-IT":
             "https://ioapp.it/scarica-io"
         }
-      },
-      {
-        "routes": [
-          "ITW_CARD_L3_ONBOARDING"
-        ],
-        "level": "normal",
-        "message": {
-          "it-IT":
-            "Al momento potresti non riuscire ad aggiungere alcuni documenti. Se succede, riprova più tardi.",
-          "en-EN":
-            "You may not be able to add some digital documents right now. If this happens, try again later."
-        }
       }
     ]
   },

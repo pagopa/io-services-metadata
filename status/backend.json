@@ -445,8 +445,8 @@
       "hidden_credentials": ["proof_of_age"],
       "itw_l3": {
         "min_app_version": {
-          "ios": "9.0.0.0",
-          "android": "9.0.0.0"
+          "ios": "3.43.1.0",
+          "android": "3.43.1.0"
         }
       },
       "proximity": {

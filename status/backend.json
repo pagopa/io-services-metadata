@@ -424,6 +424,7 @@
       },
       "feedback_banner_visible": true,
       "ipatente_cta_visible": true,
+      "upgrade_credentials_banner_visible": true,
       "discover_more_ced": {
         "min_app_version": {
           "ios": "0.0.0.0",
@@ -476,6 +477,7 @@
         "LV_EXPIRATION_REMINDER",
         "PUSH_NOTIFICATIONS_REMINDER",
         "ITW_DISCOVERY",
+        "ITW_UPGRADE_CREDENTIALS",
         "SEND_ACTIVATION_REMINDER",
         "FSE_ENGAGEMENT_BANNER"
       ]

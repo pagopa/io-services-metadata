@@ -591,7 +591,11 @@
       },
       {
         "routes": [
-          "ITW_IDENTIFICATION_MODE_SELECTION"
+          "ITW_IDENTIFICATION_MODE_SELECTION",
+          "AUTHENTICATION_LANDING",
+          "AUTHENTICATION_CIE_ID_LOGIN",
+          "LANDING_ACTIVE_SESSION_LOGIN",
+          "CIE_ID_ACTIVE_SESSION_LOGIN"
         ],
         "level": "warning",
         "message": {

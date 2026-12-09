@@ -431,6 +431,7 @@
           "android": "0.0.0.0"
         }
       },
+      "disabled_identification_methods": ["CieID"],
       "ipatente_cta_config": {
         "visibility": true,
         "url": "https://licences.ipatente.io.pagopa.it/licences",
@@ -586,6 +587,22 @@
             "https://ioapp.it/scarica-io",
           "it-IT":
             "https://ioapp.it/scarica-io"
+        }
+      },
+      {
+        "routes": [
+          "ITW_IDENTIFICATION_MODE_SELECTION",
+          "AUTHENTICATION_LANDING",
+          "AUTHENTICATION_CIE_ID_LOGIN",
+          "LANDING_ACTIVE_SESSION_LOGIN",
+          "CIE_ID_ACTIVE_SESSION_LOGIN"
+        ],
+        "level": "warning",
+        "message": {
+          "it-IT":
+            "L’accesso con l’app CieID non è al momento disponibile. Usa un altro metodo o riprova più tardi.",
+          "en-EN":
+            "Login with the CieID app is currently unavailable. Use another method or try again later."
         }
       }
     ]

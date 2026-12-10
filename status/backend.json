@@ -536,6 +536,12 @@
         },
         "limit": 20
       }
+    },
+    "messageDetails": {
+      "min_app_version": {
+        "ios": "3.43.1.0",
+        "android": "3.43.1.0"
+      }
     }
   },
   "min_supported_os": {

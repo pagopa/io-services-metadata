@@ -540,6 +540,11 @@ definitions:
         $ref: "#/definitions/AppFeedbackConfig"
       messages_feedback_banner:
         $ref: "#/definitions/MessagesFeedbackBannerConfig"
+      messageDetails:
+        type: object
+        properties:
+          min_app_version:
+            $ref: "#/definitions/VersionPerPlatform"
       services:
         $ref: "#/definitions/ServicesConfig"
       min_supported_os:

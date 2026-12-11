@@ -596,14 +596,29 @@
       },
       {
         "routes": [
-          "ITW_DISCOVERY_INFO"
+          "ITW_IDENTIFICATION_MODE_SELECTION"
         ],
-        "level": "warning",
+        "level": "normal",
         "message": {
           "it-IT":
-            "Al momento potresti non riuscire ad attivare il portafoglio digitale. Se succede, riprova più tardi.",
+            "Aggiorna l’app CieID sul tuo dispositivo prima di attivare IT‑Wallet con questo metodo.",
           "en-EN":
-            "You may not be able to activate your digital wallet right now. If this happens, try again later."
+            "Update the CieID app on your device before activating IT‑Wallet with this method."
+        }
+      },
+      {
+        "routes": [
+          "AUTHENTICATION_LANDING",
+          "AUTHENTICATION_CIE_ID_LOGIN",
+          "LANDING_ACTIVE_SESSION_LOGIN",
+          "CIE_ID_ACTIVE_SESSION_LOGIN"
+        ],
+        "level": "normal",
+        "message": {
+          "it-IT":
+            "Aggiorna l’app CieID sul tuo dispositivo prima di accedere a IO con questo metodo.",
+          "en-EN":
+            "Update the CieID app on your device before signing in to IO with this method."
         }
       }
     ]

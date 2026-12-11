@@ -620,18 +620,6 @@
           "en-EN":
             "Update the CieID app on your device before signing in to IO with this method."
         }
-      },
-      {
-        "routes": [
-          "PAYMENT_CHECKOUT_MAKE" 
-        ],
-        "level": "warning",
-        "message": {
-          "it-IT":
-            "Al momento potresti riscontrare problemi con alcuni pagamenti in app. Stiamo lavorando per risolvere il problema. Riprova più tardi.",
-          "en-EN":
-            "You may have trouble with some in-app payments. We’re working to fix the issue. Please try again later."
-        }
       }
     ]
   },

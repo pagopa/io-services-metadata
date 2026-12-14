@@ -552,6 +552,26 @@
     "items": [
       {
         "routes": [
+          "PAYMENT_ONBOARDING_SELECT_METHOD"
+        ],
+        "level": "warning",
+        "message": {
+          "it-IT":
+            "Per manutenzione, dalle ore 22 alle ore 24 non sarà possibile aggiungere metodi di pagamento.",
+          "en-EN":
+            "Due to maintenance, you will not be able to add payment methods from 10 pm to midnight."
+        },
+        "label_cta": {
+          "it-IT": "Vuoi saperne di più?",
+          "en-EN": "Want to know more?"
+        },
+        "web_url": {
+          "it-IT": "https://status.platform.pagopa.it/it/maintenance/1155993",
+          "en-EN": "https://status.platform.pagopa.it/it/maintenance/1155993"
+        }
+      },
+      {
+        "routes": [
           "IDPAY_BARCODE_RESULT"
         ],
         "level": "normal",
@@ -628,9 +648,17 @@
         "level": "warning",
         "message": {
           "it-IT":
-            "Al momento potresti riscontrare problemi con alcuni pagamenti in app. Stiamo lavorando per risolvere il problema. Riprova più tardi.",
+            "Per manutenzione, dalle ore 22 alle ore 24 non sarà possibile pagare con alcuni metodi di pagamento.",
           "en-EN":
-            "You may have trouble with some in-app payments. We’re working to fix the issue. Please try again later."
+            "Due to maintenance, you will not be able to pay with some payment methods from 10 pm to midnight."
+        },
+        "label_cta": {
+          "it-IT": "Scopri quali",
+          "en-EN": "Find out which ones"
+        },
+        "web_url": {
+          "it-IT": "https://status.platform.pagopa.it/it/maintenance/1155993",
+          "en-EN": "https://status.platform.pagopa.it/it/maintenance/1155993"
         }
       }
     ]

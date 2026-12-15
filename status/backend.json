@@ -632,6 +632,19 @@
           "en-EN":
             "You may have trouble with some in-app payments. We’re working to fix the issue. Please try again later."
         }
+      },
+      {
+        "routes": [
+          "ITW_DISCOVERY_INFO",
+          "ITW_CARD_L3_ONBOARDING"
+        ],
+        "level": "warning",
+        "message": {
+          "it-IT":
+            "Al momento potresti non riuscire ad attivare IT‑Wallet o aggiungere documenti. Se succede, riprova più tardi.",
+          "en-EN":
+            "You may not be able to activate IT‑Wallet or add documents right now. If this happens, try again later."
+        }
       }
     ]
   },

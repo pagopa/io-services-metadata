@@ -423,17 +423,6 @@
         "android": "2.67.0.2"
       },
       "feedback_banner_visible": true,
-      "disabled_credentials": [
-        "mDL",
-        "EuropeanHealthInsuranceCard",
-        "EuropeanDisabilityCard",
-        "education_attendance",
-        "education_degree",
-        "education_diploma",
-        "education_enrollment",
-        "residency",
-        "proof_of_age"
-      ],
       "ipatente_cta_visible": true,
       "upgrade_credentials_banner_visible": true,
       "discover_more_ced": {

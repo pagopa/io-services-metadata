@@ -524,6 +524,8 @@ definitions:
         $ref: "#/definitions/LoginConfig"
       oneIdentity:
         $ref: "#/definitions/OneIdentityConfig"
+      SMpt4:
+        $ref: "#/definitions/SMpt4Config"
       nativeLogin:
         $ref: "#/definitions/NativeLoginConfig"
       emailUniquenessValidation:
@@ -1547,6 +1549,14 @@ definitions:
       idpFriendlyNamesUrl:
         type: string
         description: "The URL to retrieve the list of friendly names for identity providers (IDPs)"
+  SMpt4Config:
+    type: object
+    properties:
+      rolloutPercentage:
+        type: number
+        minimum: 0
+        maximum: 100
+        description: "The percentage of users that will be able to use the SMpt4 feature"
   FimsServiceConfiguration:
     type: object
     description: "Service and organization properties of a service that can start the FIMS flow"

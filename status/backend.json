@@ -604,9 +604,9 @@
         "level": "normal",
         "message": {
           "it-IT":
-            "Aggiorna l’app CieID sul tuo dispositivo prima di attivare IT‑Wallet con questo metodo.",
+            "Se attivi IT-Wallet con l’app CieID, assicurati che sia aggiornata all'ultima versione.",
           "en-EN":
-            "Update the CieID app on your device before activating IT‑Wallet with this method."
+            "If you activate IT-Wallet with the CieID app, make sure it’s updated to the latest version."
         }
       },
       {
@@ -619,9 +619,9 @@
         "level": "normal",
         "message": {
           "it-IT":
-            "Aggiorna l’app CieID sul tuo dispositivo prima di accedere a IO con questo metodo.",
+            "Se accedi con l’app CieID, assicurati che sia aggiornata all'ultima versione.",
           "en-EN":
-            "Update the CieID app on your device before signing in to IO with this method."
+            "If you sign in with the CieID app, make sure it’s updated to the latest version."
         }
       }
     ]

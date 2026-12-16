@@ -346,6 +346,9 @@
       "cieNativeRedirectsEnabled": false,
       "cieAndroidClearSessionCookiesEnabled": false
     },
+    "SMpt4": {
+      "rolloutPercentage": 0
+    },
     "pn": {
       "enabled": true,
       "min_app_version": {

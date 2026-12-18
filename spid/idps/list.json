@@ -73,12 +73,6 @@
       "name": "TIM id",
       "logo": "https://assets.io.pagopa.it/spid/idps/spid-idp-timid.png",
       "profileUrl": "https://id.tim.it/identity/private/"
-    },
-    {
-      "id": "teamsystemid",
-      "name": "TeamSystem ID",
-      "logo": "https://assets.io.pagopa.it/spid/idps/spid-idp-teamsystemid.png",
-      "profileUrl": "https://identity.teamsystem.com/"
     }
   ]
 }

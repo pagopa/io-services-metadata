@@ -481,8 +481,7 @@
         "LV_EXPIRATION_REMINDER",
         "PUSH_NOTIFICATIONS_REMINDER",
         "ITW_DISCOVERY",
-        "SEND_ACTIVATION_REMINDER",
-        "FSE_ENGAGEMENT_BANNER"
+        "SEND_ACTIVATION_REMINDER"
       ]
     },
     "app_feedback": {
